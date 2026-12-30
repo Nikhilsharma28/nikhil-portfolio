@@ -140,11 +140,12 @@ font-weight: 600;
 
 
 .allProject{
-    margin-top: 45px;
+    grid-template-columns: repeat(2, 1fr);
+        padding: 0 25px;
+        gap: 25px;
 }
 .projectCard{
-    width: 390px;
-    height: 490px;
+    width:100%;
 }
 .projectCard h3{
     font-size: 19px;
@@ -371,12 +372,16 @@ nav ul li a{
 
 
 .allProject{
-    margin-top: 43px;
-    flex-direction: column;
+   width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        padding: 0 15px;
 }
 .projectCard{
-    width: 92%;
-    height: auto;
+     width: 100%;
+        max-width: 400px;
+        height: auto;
 }
 .projectCard h3{
     font-size: 18px;
